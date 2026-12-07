@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-11-30T18:31:48.190Z",
+  "updatedAt": "2026-12-07T18:37:29.352Z",
   "source": "DefiLlama",
   "metrics": {
     "rwaTvl": {
-      "value": 2815472581.9358473,
-      "count": 191,
-      "fetchedAt": "2026-11-30T18:31:44.540Z"
+      "value": 2454691259.1998563,
+      "count": 195,
+      "fetchedAt": "2026-12-07T18:37:28.206Z"
     },
     "robinhoodChain": {
-      "value": 998387451.1863663,
-      "fetchedAt": "2026-11-30T18:31:44.571Z"
+      "value": 921710022.7966523,
+      "fetchedAt": "2026-12-07T18:37:28.225Z"
     },
     "robinhoodStables": {
-      "value": 987164109.7746661,
-      "fetchedAt": "2026-11-30T18:31:45.419Z"
+      "value": 934658495.6917857,
+      "fetchedAt": "2026-12-07T18:37:28.274Z"
     },
     "tonTvl": {
-      "value": 52497946.59819566,
-      "fetchedAt": "2026-11-30T18:31:48.190Z"
+      "value": 33687518.31946412,
+      "fetchedAt": "2026-12-07T18:37:29.352Z"
     },
     "robinhoodDexVolume": {
-      "value": 368508191.65,
-      "fetchedAt": "2026-11-30T18:31:46.548Z"
+      "value": 234911527.07999998,
+      "fetchedAt": "2026-12-07T18:37:28.657Z"
     },
     "robinhoodBridged": {
-      "value": 1933200022,
-      "fetchedAt": "2026-11-30T18:31:48.145Z"
+      "value": 1791888661,
+      "fetchedAt": "2026-12-07T18:37:29.336Z"
     },
     "robinhoodAppFees": {
-      "value": 777526.2900000002,
-      "fetchedAt": "2026-11-30T18:31:47.346Z"
+      "value": 577838.7600000004,
+      "fetchedAt": "2026-12-07T18:37:29.176Z"
     }
   }
 }
